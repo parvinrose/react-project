@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f0df;
+  overflow-x: hidden;
+}
+
+/* Header */
+.site-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  margin-right: 10px;
+}
+
+.site-name {
+  font-size: 1.4rem;
+  color: #234d20;
+}
+
+.nav-links a {
+  margin-left: 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  color: #234d20;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #3a6b35;
+}
+
+
+
+section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 4rem 2rem;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 3rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 1rem;
+    }
+
+.contact-container {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.contact-left,
+.contact-right {
+  flex: 1 1 48%;
+  padding: 1rem;
+}
+
+.contact-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background-color: #b2b2b2;
+  transform: translateX(-50%);
+}
+
+    /* Left Side */
+    .contact-left h3 {
+      font-size: 1.7rem;
+      margin-bottom: 1rem;
+      color: #2e4b2c;
+    }
+
+    .contact-left p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      color: #2e4b2c;
+    }
+
+    .contact-left img {
+  max-width: 80%;
+  height: 330px; /* Set a fixed height */
+  object-fit: cover; /* Keeps aspect ratio and fills the area */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+    /* Right Side - Form */
+    .contact-right form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .form-row input {
+      flex: 1 1 48%;
+    }
+
+    input, textarea {
+      padding: 0.75rem;
+      border: none;
+      border-bottom: 2px solid #2e4b2c;
+      background-color: transparent;
+      font-size: 1rem;
+      color: #2e4b2c;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #6b8b55;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    button {
+      width: 120px;
+      padding: 0.75rem;
+      background-color: #2e4b2c;
+      color: #fff;
+      border: none;
+      border-radius: 20px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: white;
+      color: black;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2rem;
+      }
+
+      .form-row {
+        flex-direction: column;
+      }
+
+      .form-row input {
+        flex: 1 1 100%;
+      }
+    }
+
+
+
+    /* Footer Base */
+.site-footer {
+  background-color: #0f3f1f;
+  padding: 40px 40px 40px;
+  font-family: 'Georgia', serif;
+  color: white;
+  border-top: 1px solid white;
+}
+
+/* Top part: logo + links */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+/* Brand/logo */
+.footer-brand {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+}
+
+.footer-logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.footer-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Footer Links */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: wheat;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+/* Bottom copyright */
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 30px;
+}
+
+/* Responsive: center everything on small screens */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+}

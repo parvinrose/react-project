@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Experience</title>
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo-container">
+      <img src="logo.jpg"  class="logo" />
+      <span class="site-name">Travel Experience</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="todo.html">TodoList</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Travel is best one<br> choose correctly</h1>
+    <p>We Discover more place with adventures</p>
+    <button>Explore Now</button>
+
+    <!-- 7 floating images -->
+    <img src="img1.jpg" alt="decor" class="img1" />
+    <img src="img2.jpg" alt="decor" class="img2" />
+    <img src="img3.jpg" alt="decor" class="img3" />
+    <img src="img4.jpg" alt="decor" class="img4" />
+    <img src="img5.jpg" alt="decor" class="img5" />
+    <img src="img6.jpg" alt="decor" class="img6" />
+    <img src="img7.jpg" alt="decor" class="img7" />
+
+
+    <div class="chat-widget">
+  <div class="chat-button" onclick="toggleChat()">Let's Chat</div>
+  <div class="chat-box" id="chatBox">
+    <div class="chat-header">Support</div>
+    <div class="chat-body">
+      <div class="bot-message">Hi! How can I help you?</div>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Type your message..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+</div>
+
+
+
+  </section>
+
+<section class="about-section">
+    <h2>About</h2>
+
+    <div class="about-content">
+      <div class="image-stack">
+        <img src="living room.png" class="img-top">
+        <img src="ro.png" class="img-bottom">
+      </div>
+
+      <div class="text-content">
+        <p class="subheading">Our Story & Vision</p>
+       <p class="scroll-reveal">
+             Carrington on The River offers a serene <br>
+              countryside retreat with cozy accommodations and modern amenities.<br>
+                Nestled in lush landscapes,<br>
+               our apartments provide the perfect setting for<br> 
+                  families and romantic getaways. Immerse yourself <br>
+                 in nature's beauty while enjoying the comfort of<br>
+                  spacious living quarters and breathtaking views.
+</p>
+
+        <a href="#" class="btn">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+
+  <main>
+    <h1>Why Choose Us</h1>
+    <h2>Experience Serenity</h2>
+    <p class="intro">
+      At Carrington on The River, we aim to provide a tranquil escape for our <br>
+      commitment to exceptional service and attention to detail<br> ensures a relaxing stay amidst the picturesque countryside.
+    </p>
+    <div class="features-container">
+      <div class="feature visible">
+        <div class="icon"><i class="fa-solid fa-hotel"></i></div>
+        <h3>Scenic Views</h3>
+        <p>Wake up to the calming sights of the river and surrounding greenery. Our location offers a peaceful retreat where you can unwind and connect with nature, creating unforgettable memories.</p>
+      </div>
+      <div class="feature visible">
+        <div class="icon"><i class="fa-solid fa-camera"></i></div>
+        <h3>Modern Comfort</h3>
+        <p>Experience the perfect blend of rustic charm and modern convenience. Our accommodations are designed to provide a cozy and comfortable stay, ensuring that every guest feels at home.</p>
+      </div>
+      <div class="feature visible">
+        <div class="icon"><i class="fa-solid fa-tree"></i></div>
+        <h3>Tranquil Ambiance</h3>
+        <p>Relax in a serene environment surrounded by the soothing sounds of nature. Our tranquil ambiance, combined with warm hospitality, creates an oasis of peace and rejuvenation.</p>
+      </div>
+      <div class="feature visible">
+        <div class="icon"><i class="fa-solid fa-utensils"></i></div>
+        <h3>Personalized Service</h3>
+        <p>We believe in offering personalized attention to each guest, ensuring that your stay is tailored to your preferences. From special requests to unique experiences, we are here to make your visit memorable.</p>
+      </div>
+    </div>
+  </main>
+
+
+  
+<!-- Testimonials Section -->
+  <section aria-labelledby="testimonials-title">
+    <h1 id="testimonials-title">Testimonials</h1>
+    <div class="subheading">Guest Reviews</div>
+    <div class="description">
+      Our guests love the tranquility and beauty of Carrington on The<br>
+       River. Here's what they have to say:
+    </div>
+
+    <div class="testimonial">
+      <div class="name">Ene–Mantaro</div>
+      <p>"A hidden gem by the river. The perfect escape from the city!"</p>
+    </div>
+
+    <div class="testimonial">
+      <div class="name">Mississippi–Missouri</div>
+      <p>"Absolutely breathtaking views and impeccable service."</p>
+    </div>
+
+    <div class="testimonial">
+      <div class="name">Red Rock–Hell Roaring</div>
+      <p>'A peaceful retreat that rejuvenates the soul.'</p>
+    </div>
+  </section>
+
+
+<!-- Special Offer Content -->
+  <section class="special-offer" aria-labelledby="special-offer-title">
+    <h2 id="special-offer-title">Special Offer</h2>
+    <p>Book your stay now and enjoy a complimentary breakfast by the riverside</p>
+    <button class="cta-button">Book Now</button>
+  </section>
+
+  <!-- Image with Hover-Only Light Overlay -->
+  <div class="image-container" id="offerImage">
+    <img src="nature.jpg" />
+    <div class="fade-overlay"></div>
+  </div>
+
+
+   <section class="contact-section">
+  <h2 class="contact-heading">Contact</h2>
+
+  <div class="contact-content">
+    <div class="contact-image">
+      <img src="balcony.jpg">
+    </div>
+
+    <form class="contact-form">
+      <div class="name-fields">
+        <input type="text" placeholder="First name">
+        <input type="text" placeholder="Last name">
+      </div><br>
+      <input type="email" placeholder="Email"><br>
+      <textarea placeholder="Long answer"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</section>
+
+
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <img src="logo.jpg" class="footer-logo" />
+      <span class="footer-name">Travel Experience</span>
+    </div>
+
+    <div class="footer-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">contact</a>
+     <a href="todo.html">TodoList</a>
+    
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025  Travel Experience. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+   <script src="script.js"></script>
+
+
+</body>
+</html>

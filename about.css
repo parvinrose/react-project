@@ -1,0 +1,374 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f0df;
+  overflow-x: hidden;
+}
+
+/* Header */
+.site-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 60px;
+  margin-right: 10px;
+}
+
+.site-name {
+  font-size: 1.4rem;
+  color: #234d20;
+}
+
+.nav-links a {
+  margin-left: 30px;
+  text-decoration: none;
+  font-size: 1rem;
+  color: #234d20;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #3a6b35;
+}
+
+
+
+* Main Hero Section */
+.hero {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Left Image Stack */
+.hero-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+  min-width: 280px;
+}
+
+.image {
+  width: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.image-bottom {
+  width: 70%; /* mimic design from screenshot */
+}
+
+/* Right Text Content */
+.hero-content {
+  flex: 2;
+  min-width: 300px;
+}
+
+.hero-content h1 {
+  font-size: 2.6rem;
+  color: #264d2f;
+  margin-bottom: 10px;
+}
+
+.hero-content h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #5c7a5c;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  max-width: 600px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .image-bottom {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  nav a {
+    margin-left: 10px;
+  }
+}
+
+
+
+/* Heading */
+.main-title {
+ padding: 120px;
+  font-size: 3rem;
+  margin-left: -140px;
+  color: #264d2f;
+  font-weight: normal;
+}
+
+/* Layout */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.images {
+  position: relative;
+  width: 350px;
+  min-width: 280px;
+  margin-top: 30px;
+}
+
+.images {
+  position: relative;
+  width: 350px; /* container width */
+  margin-top: 30px;
+}
+
+.image {
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+
+/* First image bigger */
+.image-top {
+  width: 100%;
+  height: 300px;  /* bigger height */
+  display: block;
+}
+
+/* Second image normal (smaller) */
+.image-bottom {
+  position: absolute;
+  width: 60%;
+  height: 240px; /* smaller height */
+  bottom: -150px;
+  left: 155px;
+}
+
+/* Text */
+.text {
+  flex: 1;
+  min-width: 300px;
+  color: #264d2f;
+}
+
+.text h2 {
+  font-size: 1.7rem;
+  margin-bottom: 20px;
+  color:#264d2f;
+  font-weight: normal;
+}
+
+.text p {
+  font-size: 1.6rem;
+  line-height: 1.7;
+  color: #264d2f;
+}
+
+
+@media (max-width: 768px) {
+  .images {
+    width: 100%;
+    text-align: center;
+  }
+
+  .image-bottom {
+    position: static;
+    width: 60%;
+    margin-top: 20px;
+  }
+  .text {
+    text-align: center;
+  }
+}
+
+
+section {
+      max-width: 1000px;
+      margin: 5rem auto;
+      padding: 2rem;
+    }
+
+    .section-title {
+      font-size: 3rem;
+      border-bottom: 1px solid #999;
+      margin-bottom: 3rem;
+      font-weight: normal;
+      text-align: left;
+      padding-left: 4rem; 
+      color: #234d20;
+    }
+
+    .text-content {
+      max-width: 600px;
+      float: right;
+      opacity: 0;
+      transform: translateY(60px);
+      transition: all 1s ease;
+      color: #264d2f;
+    }
+
+    .text-content.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .subtitle {
+      text-transform: uppercase;
+      font-size: 1rem;
+      color: #4a5e3f;
+      margin-bottom: 1rem;
+    }
+
+    .main-text {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .note {
+      font-size: 1rem;
+      color: #4a5e3f;
+    }
+
+    /* Responsive Styles */
+    @media (max-width: 768px) {
+      .section-title {
+        font-size: 2.5rem;
+      }
+
+      .text-content {
+        float: none;
+        margin: 0 auto;
+      }
+
+      .main-text {
+        font-size: 1.1rem;
+      }
+
+      .note {
+        font-size: 0.95rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .section-title {
+        font-size: 2rem;
+      }
+
+      section {
+        padding: 1rem;
+      }
+    }
+
+
+
+
+/* Footer Base */
+.site-footer {
+  background-color: #0f3f1f;
+  padding: 40px 40px 40px;
+  font-family: 'Georgia', serif;
+  color: white;
+  border-top: 1px solid white;
+}
+
+/* Top part: logo + links */
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+/* Brand/logo */
+.footer-brand {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+}
+
+.footer-logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.footer-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Footer Links */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: wheat;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+/* Bottom copyright */
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #777;
+  margin-top: 30px;
+}
+
+/* Responsive: center everything on small screens */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Experience</title>
+  <link rel="stylesheet" href="about.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+<body>
+
+      <!-- Header -->
+  <header class="site-header">
+    <div class="logo-container">
+      <img src="logo.jpg"  class="logo" />
+      <span class="site-name">Travel Experience</span>
+    </div>
+    <nav class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="#">About</a>
+      <a href="contact.html">Contact</a>
+    <a href="todo.html">TodoList</a>
+    </nav>
+  </header>
+
+
+<section class="container">
+    <h1 class="main-title">We Adventures and more creative places</h1>
+
+    <div class="content-wrapper">
+      <!-- Left: Images -->
+      <div class="images">
+        <img src="img1.jpg"  class="image image-top" />
+        <img src="img2.jpg"  class="image image-bottom" />
+      </div>
+
+      <!-- Right: Text -->
+      <div class="text">
+        <h2>Your Serene Retreat</h2>
+        <p>
+          Immerse yourself in the beauty of nature at Carrington on The River.
+          Our cozy B&B offers a peaceful escape with modern amenities and breathtaking views.
+          Whether you seek a family getaway or a romantic rendezvous, our tranquil setting is perfect for all.
+          Unwind in spacious accommodations, enjoy the fully equipped kitchen,
+          and soak in the serenity of lush greenery that surrounds you.
+        </p>
+      </div>
+    </div>
+  </section><br><br><br><br><br><br>
+
+
+<section id="location">
+    <div class="section-title">Location</div>
+    <div class="text-content" id="animated-text">
+      <div class="subtitle">Visit Us</div>
+      <p class="main-text">
+        Located in the heart of serene landscapes, Carrington on The River provides the perfect escape from the hustle and bustle of city life, offering breathtaking views and a peaceful atmosphere for your retreat.
+      </p>
+      <p class="note">
+        Explore the beauty of nature and unwind in the comfort of our country B&B. We are easily accessible and look forward to welcoming you to our picturesque getaway.
+      </p>
+    </div>
+  </section><br><br><br><br><br><br><br><br>
+
+
+
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <img src="logo.jpg" class="footer-logo" />
+      <span class="footer-name">Travel Experience</span>
+    </div>
+
+    <div class="footer-links">
+      <a href="home.html">Home</a>
+      <a href="#">About</a>
+      <a href="contact.html">contact</a>
+       <a href="todo.html">TodoList</a>
+    
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025  Travel Experience. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+  <script>
+    // Scroll animation using IntersectionObserver
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    const animatedText = document.getElementById('animated-text');
+    observer.observe(animatedText);
+  </script>
+
+
+
+  
+</body>
+</html>
